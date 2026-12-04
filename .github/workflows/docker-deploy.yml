@@ -40,3 +40,6 @@ jobs:
           context: .
           push: true
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/practica-final-devops:latest
+
+      - name: Desplegar en Render
+        run: curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
