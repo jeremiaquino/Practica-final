@@ -8,7 +8,7 @@ describe('Prueba de la aplicacion Hola Mundo', () => {
 
         expect(response.statusCode).toBe(200);
         expect(response.text).toBe(
-            'Hola Mundo! Mi primera aplicacion con DevOps y CI/CD'
+            'Hola Mundo! Mi primera aplicacion con DevOps y CI/CD Practica Final de Electiva 2'
         );
     });
 });
